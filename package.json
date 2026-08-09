@@ -1,0 +1,13 @@
+{
+  "name": "cricket-demo",
+  "version": "1.0.0",
+  "description": "斗蛐蛐联机 Demo - 最简版",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
